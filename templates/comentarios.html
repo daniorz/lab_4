@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentarios</title>
+</head>
+<body>
+
+    <h2>Deja un comentario</h2>
+
+    <form method="post" action="/comentario">
+            <label for="mensaje">Comentario:</label>
+            <input type="text" name="mensaje">
+            <button type="submit">Enviar</button>
+    </form>
+
+    <h3>Comentarios:</h3>
+
+    {% for comentario in comentarios %}
+        <p>{{ comentario }}</p>
+    {% endfor %}
+</body>
+</html>

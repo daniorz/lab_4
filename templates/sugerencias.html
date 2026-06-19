@@ -1,0 +1,50 @@
+<!-- HEADER -->
+<div class="bg-gray-800 p-6 shadow-md flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-cyan-400">
+        💬 Buzón de Sugerencias
+    </h1>
+
+    <span class="text-gray-300">
+        Usuario activo
+    </span>
+</div>
+
+<!-- CONTENIDO -->
+<div class="max-w-4xl mx-auto p-6">
+
+    <!-- FORMULARIO -->
+    <form method="POST" class="bg-gray-800 p-6 rounded-2xl shadow-lg mb-6">
+
+        <h2 class="text-xl font-semibold mb-4 text-cyan-300">
+            Nueva sugerencia
+        </h2>
+
+        <input type="text"
+               name="mensaje"
+               placeholder="Escribe tu sugerencia..."
+               class="w-full p-3 rounded-lg bg-gray-700 text-white focus:ring-2 focus:ring-cyan-400 outline-none mb-4">
+
+        <button class="bg-green-500 hover:bg-green-600 text-black font-bold px-6 py-2 rounded-lg">
+            Enviar
+        </button>
+
+    </form>
+
+    <!-- LISTA DE MENSAJES -->
+    <div class="space-y-4">
+
+        {% for m in datos %}
+
+        <div class="bg-gray-800 p-4 rounded-xl border border-gray-700 hover:border-cyan-400 transition">
+
+            <p class="text-gray-200">
+                {{ m[0] }}
+            </p>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
